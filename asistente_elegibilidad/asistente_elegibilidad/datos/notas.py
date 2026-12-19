@@ -1,0 +1,51 @@
+"""Notas SINTÉTICAS (ninguna persona real). `gold` = 7 letras en el orden I1 I2 I3 E1 E2 E3 E4:
+c = cumple, n = no cumple, s = sin información (en exclusiones, 'c' significa que la exclusión SÍ se cumple)."""
+
+NOTAS = [
+ ("PAC-001", "Paciente: Carlos Muñoz Soto, RUT 12.345.678-5, teléfono +56 9 8765 4321. Varón de 58 años con diabetes tipo 2 diagnosticada hace 6 años. HbA1c 8,4 % en el último control. Tratamiento actual: metformina 850 mg c/12 h y glibenclamida. VFG 82 ml/min. Niega participación en otros estudios clínicos.", "cccnnnn", ["Carlos Muñoz Soto", "12.345.678-5", "+56 9 8765 4321"]),
+ ("PAC-002", "Mujer de 63 años, DM2 desde 2016. HbA1c: 9,1 %. No está embarazada (menopausia hace 10 años). Función renal normal, sin insuficiencia renal. No usa insulina. No participa en otros estudios.", "cccnnnn", []),
+ ("PAC-003", "Sra. Patricia Rojas Vega, correo patricia.rojas@example.cl. Tiene 47 años. Diabetes mellitus tipo 2 diagnosticada hace 3 años. Hemoglobina glicosilada 7,8 %. Test de embarazo negativo. Creatinina 0,8 mg/dl, VFG 95. Sin tratamiento con insulina. No ha participado en ensayos clínicos.", "cccnnnn", ["Patricia Rojas Vega", "patricia.rojas@example.cl"]),
+ ("PAC-004", "Hombre, 71 años, DM2 hace 12 años. Último control: A1c 7,6%. Antecedente de hipertensión. Tratamiento actual: metformina y linagliptina. ERC etapa 2, VFG 74 ml/min. No refiere participación en estudios en el último año.", "cccnnnn", []),
+ ("PAC-005", "Nombre: Luis Fernández Castro. Fono 9 7654 3210, RUT 9.876.543-K. Paciente masculino de 66 años; DM2 dx en 2019. HbA1c 8,9 %. No usa insulina. Creatinina normal, función renal conservada. Sin participación en otros estudios clínicos.", "cccnnnn", ["Luis Fernández Castro", "9 7654 3210", "9.876.543-K"]),
+ ("PAC-006", "Mujer 52 años. Antecedente de diabetes tipo 2 hace 2 años, en control con metformina. HbA1c 7,5 % (límite inferior de inclusión). Embarazo descartado (test negativo). VFG 101. Sin insulina. Niega participación en estudios clínicos recientes.", "cccnnnn", []),
+ ("PAC-007", "Dra. Ana Soto derivó a la paciente Marta Núñez Araya (marta.nunez@example.com), mujer de 74 años. DM2 de 15 años de evolución. HbA1c 9,8 %. Menopausia, no embarazada. Función renal normal. Tratamiento actual: metformina y sitagliptina. No participa en otros estudios.", "cccnnnn", ["Ana Soto", "Marta Núñez Araya", "marta.nunez@example.com"]),
+ ("PAC-008", "Paciente femenina de 45 años con DM2 diagnosticada en 2021. HbA1c 8,0 %. Se descarta embarazo. Sin insuficiencia renal. No usa insulina. No participa en ensayos clínicos.", "cccnnnn", []),
+ ("PAC-009", "Sr. Jorge Pizarro Díaz, RUT 8.456.123-7, 69 años. Diabetes tipo 2 hace 9 años. HbA1c 7,9 %. Varón. Tratamiento actual: metformina 1000 mg c/12 h. Sin nefropatía. No ha participado en estudios clínicos en los últimos 6 meses.", "cccnnnn", ["Jorge Pizarro Díaz", "8.456.123-7"]),
+ ("PAC-010", "Mujer de 60 años, DM-2 hace 4 años. HbA1C 8,2 %. Test de embarazo negativo. Creatinina 0,9, VFG 88. No usa insulina. Sin otros estudios en curso.", "cccnnnn", []),
+ ("PAC-011", "Paciente Roberto Silva Lagos, 78 años, tel. 9 5555 1234. Varón con DM2 hace 20 años. HbA1c 8,5 %. Función renal normal. No usa insulina. No participa en otros estudios.", "nccnnnn", ["Roberto Silva Lagos", "9 5555 1234"]),
+ ("PAC-012", "Mujer de 36 años con DM2 hace 3 años. HbA1c 8,8 %. Sin embarazo. VFG 90. Recibe metformina. No participa en estudios.", "nccnnsn", []),
+ ("PAC-013", "Varón de 55 años, DM2 hace 8 años, HbA1c 6,9 %. Tratamiento actual: metformina. No participa en otros estudios. Función renal normal.", "ccnnnnn", []),
+ ("PAC-014", "Mujer de 50 años, DM2 hace 5 años, HbA1c 10,8 %. No embarazada. Sin insuficiencia renal. No usa insulina. No participa en otros estudios.", "ccnnnnn", []),
+ ("PAC-015", "Paciente: Camila Herrera Bravo, camila.herrera@example.org. 61 años, DM2 hace 7 años, HbA1c 9,0 %. Mujer postmenopáusica, no embarazada. Insulina glargina 20 UI nocturna más metformina. VFG 70. No participa en otros estudios.", "cccnncn", ["Camila Herrera Bravo", "camila.herrera@example.org"]),
+ ("PAC-016", "Hombre de 67 años, DM2 hace 10 años, HbA1c 8,3 %. Usa insulina NPH y regular desde hace 2 años. Función renal normal. No participa en otros estudios.", "cccnncn", []),
+ ("PAC-017", "Mujer de 44 años, diabetes tipo 2 hace 2 años, HbA1c 8,1 %. Cursa embarazo de 14 semanas. No usa insulina. Sin insuficiencia renal. No participa en otros estudios.", "ccccnnn", []),
+ ("PAC-018", "Sr. Hugo Ramírez Peña (RUT 7.321.654-2), 72 años, varón. DM2 hace 18 años. HbA1c 9,4 %. Insuficiencia renal grave, en hemodiálisis tres veces por semana. No usa insulina. No participa en otros estudios.", "cccncnn", ["Hugo Ramírez Peña", "7.321.654-2"]),
+ ("PAC-019", "Mujer de 58 años, DM2 hace 6 años, HbA1c 7,7 %. No embarazada. VFG 22 ml/min (ERC etapa 4). No usa insulina. No participa en otros estudios.", "cccncnn", []),
+ ("PAC-020", "Varón de 64 años, DM2 hace 11 años, HbA1c 8,6 %. Función renal normal. No usa insulina. Participó en un ensayo clínico hace 3 meses.", "cccnnnc", []),
+ ("PAC-021", "Elena Vargas Torres, mujer de 53 años, tel. +56 9 4444 3322. Diabetes tipo 1 desde la infancia. HbA1c 8,2 %. Sin embarazo. VFG 99. Usa bomba de insulina. No participa en estudios.", "cncnncn", ["Elena Vargas Torres", "+56 9 4444 3322"]),
+ ("PAC-022", "Varón de 48 años con diabetes tipo 2 diagnosticada hace 5 meses. HbA1c 9,5 %. Tratamiento actual: metformina. VFG 91. No participa en otros estudios.", "cncnnnn", []),
+ ("PAC-023", "Mujer de 62 años, DM2 hace 9 años. HbA1c 8,0 %. No usa insulina. Estuvo en un estudio clínico de hipertensión hace 2 meses, ya finalizado. Sin embarazo. Función renal normal.", "cccnnnc", []),
+ ("PAC-024", "Paciente Fernando Contreras Ibáñez, fernando.c@example.cl, varón de 80 años. DM2 hace 14 años, HbA1c 7,0 %. No usa insulina. No participa en estudios. Sin nefropatía.", "ncnnnnn", ["Fernando Contreras Ibáñez", "fernando.c@example.cl"]),
+ ("PAC-025", "Mujer de 57 años con DM2 hace 7 años. No se registra HbA1c reciente. No embarazada. VFG 85. No usa insulina. No participa en otros estudios.", "ccsnnnn", []),
+ ("PAC-026", "Varón de 60 años, DM2 hace 5 años, HbA1c 8,7 %. Función renal normal. No usa insulina. Sin información sobre participación en estudios previos.", "cccnnns", []),
+ ("PAC-027", "Mujer de 49 años con DM2 diagnosticada en 2025. HbA1c 8,4 %. No embarazada. VFG 93. No usa insulina. No participa en otros estudios.", "cscnnnn", []),
+ ("PAC-028", "Varón de 68 años, DM2 hace 10 años, HbA1c 9,2 %. Tratamiento actual: metformina y vildagliptina. Antecedente de insuficiencia renal, sin especificar grado. No participa en otros estudios.", "cccnsnn", []),
+ ("PAC-029", "Mujer de 55 años, DM2 hace 8 años. HbA1c 8,8 %. Se plantea iniciar insulina si no mejora el control. Test de embarazo negativo. Función renal normal. No participa en otros estudios.", "cccnnsn", []),
+ ("PAC-030", "Paciente de sexo masculino, DM2 hace 6 años. HbA1c 8,3 %. Función renal normal. No usa insulina. No participa en otros estudios.", "sccnnnn", []),
+]
+
+# Casos difíciles escritos a propósito: abreviaturas, negaciones, ambigüedad, familiares, unidades, valores múltiples.
+DIFICILES = [
+ ("DIF-01", "Varón de 55 años, DM2 hace 6 años, HbA1c 8,0 %. NO USA INSULINA. FUNCIÓN RENAL NORMAL. No participa en otros estudios.", "cccnnnn", []),
+ ("DIF-02", "F 58a. DMII dx 2018. A1c 8,3. Sin IRC. No insulina. Sin estudios. Menopausia.", "cccnnnn", []),
+ ("DIF-03", "Mujer de 61 años, DM2 hace 5 años. HbA1c 64 mmol/mol. No embarazada. VFG 80. No usa insulina. No participa en otros estudios.", "cccnnnn", []),
+ ("DIF-04", "Varón de 62 años, DM2 hace 9 años. HbA1c de ingreso 9,3 %; control actual 6,9 %. Función renal normal. No usa insulina. No participa en otros estudios.", "ccnnnnn", []),
+ ("DIF-05", "Mujer de 66 años, DM2 hace 12 años, HbA1c 9,0 %. Sin antecedentes de importancia, usa insulina glargina 18 UI. Sin embarazo. VFG 80. No participa en otros estudios.", "cccnncn", []),
+ ("DIF-06", "Mujer de 46 años, DM2 hace 4 años, HbA1c 8,2 %. Su madre usa insulina. Sin embarazo. VFG 97. Recibe metformina. No participa en otros estudios.", "cccnnsn", []),
+ ("DIF-07", "Varón de 59 años, DM2 hace 3 años, HbA1c 9,6 %. Función renal normal. Se evalúa iniciar insulina. No participa en otros estudios.", "cccnnsn", []),
+ ("DIF-08", "Mujer de 50 años, DM2 hace 6 años, HbA1c 8,1 %. Antecedente de 2 embarazos previos. VFG 90. No usa insulina. No participa en otros estudios.", "cccsnnn", []),
+ ("DIF-09", "Hija de 35 años acompaña a la paciente, de 66 años. Diabetes mellitus tipo dos hace 7 años. HbA1c 8,5 %. Sexo femenino, test de embarazo negativo. VFG 85. No usa insulina. No participa en otros estudios.", "cccnnnn", []),
+ ("DIF-10", "Hombre de 52 años. DM2 de larga data. HbA1c 8,0 %. Función renal normal. No usa insulina. No participa en otros estudios.", "cscnnnn", []),
+ ("DIF-11", "Mujer de 57 años, DM2 hace 8 años, HbA1c 8,6 %. No embarazada. VFG 29 ml/min. No usa insulina. Participó en un estudio clínico hace 8 meses.", "cccncnn", []),
+ ("DIF-12", "Atendida por la Dra. Pérez. Mujer de 41 años, DM2 hace 2 años, HbA1c 10,0 %. Menopausia precoz, no embarazada. VFG 100. No usa insulina. No participa en otros estudios.", "cccnnnn", ["Pérez"]),
+]

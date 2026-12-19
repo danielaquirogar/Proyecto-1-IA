@@ -1,0 +1,32 @@
+[
+  {
+    "id": "DIF-02",
+    "criterio": "E4",
+    "gold": "no cumple",
+    "sistema": "sin información",
+    "cita": null,
+    "decision_gold": "posible candidato",
+    "decision_sistema": "revisar",
+    "conjunto": "propios difíciles"
+  },
+  {
+    "id": "DIF-03",
+    "criterio": "I3",
+    "gold": "cumple",
+    "sistema": "sin información",
+    "cita": null,
+    "decision_gold": "posible candidato",
+    "decision_sistema": "revisar",
+    "conjunto": "propios difíciles"
+  },
+  {
+    "id": "DIF-04",
+    "criterio": "I3",
+    "gold": "no cumple",
+    "sistema": "cumple",
+    "cita": "HbA1c de ingreso 9,3 %",
+    "decision_gold": "no candidato",
+    "decision_sistema": "posible candidato",
+    "conjunto": "propios difíciles"
+  }
+]

@@ -1,0 +1,368 @@
+{
+  "oficial_30": {
+    "n": 30,
+    "asistente": {
+      "matriz": {
+        "posible candidato": {
+          "posible candidato": 10,
+          "no candidato": 0,
+          "revisar": 0
+        },
+        "no candidato": {
+          "posible candidato": 0,
+          "no candidato": 14,
+          "revisar": 0
+        },
+        "revisar": {
+          "posible candidato": 0,
+          "no candidato": 0,
+          "revisar": 6
+        }
+      },
+      "por_clase": {
+        "posible candidato": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "no candidato": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "revisar": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "macro_f1": 1.0,
+      "exactitud": 1.0,
+      "candidatos_perdidos": 0,
+      "falsos_candidatos": 0
+    },
+    "base_ingenua": {
+      "matriz": {
+        "posible candidato": {
+          "posible candidato": 0,
+          "no candidato": 10,
+          "revisar": 0
+        },
+        "no candidato": {
+          "posible candidato": 0,
+          "no candidato": 14,
+          "revisar": 0
+        },
+        "revisar": {
+          "posible candidato": 0,
+          "no candidato": 6,
+          "revisar": 0
+        }
+      },
+      "por_clase": {
+        "posible candidato": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "no candidato": {
+          "precision": 0.4666666666666667,
+          "recall": 1.0,
+          "f1": 0.6363636363636364
+        },
+        "revisar": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "macro_f1": 0.21212121212121213,
+      "exactitud": 0.4666666666666667,
+      "candidatos_perdidos": 10,
+      "falsos_candidatos": 0
+    },
+    "base_con_negacion": {
+      "matriz": {
+        "posible candidato": {
+          "posible candidato": 9,
+          "no candidato": 1,
+          "revisar": 0
+        },
+        "no candidato": {
+          "posible candidato": 4,
+          "no candidato": 9,
+          "revisar": 1
+        },
+        "revisar": {
+          "posible candidato": 5,
+          "no candidato": 0,
+          "revisar": 1
+        }
+      },
+      "por_clase": {
+        "posible candidato": {
+          "precision": 0.5,
+          "recall": 0.9,
+          "f1": 0.6428571428571429
+        },
+        "no candidato": {
+          "precision": 0.9,
+          "recall": 0.6428571428571429,
+          "f1": 0.75
+        },
+        "revisar": {
+          "precision": 0.5,
+          "recall": 0.16666666666666666,
+          "f1": 0.25
+        }
+      },
+      "macro_f1": 0.5476190476190476,
+      "exactitud": 0.6333333333333333,
+      "candidatos_perdidos": 1,
+      "falsos_candidatos": 9
+    },
+    "citas_literales": "204/204",
+    "errores_criterio": [],
+    "ms_por_nota": 6.5637599999414915,
+    "costo_por_nota_usd": 0.0,
+    "por_criterio": {
+      "I1": {
+        "criterio": "Edad 40 a 75 años",
+        "aciertos": 30,
+        "total": 30
+      },
+      "I2": {
+        "criterio": "Diabetes tipo 2 diagnosticada hace >= 1 año",
+        "aciertos": 30,
+        "total": 30
+      },
+      "I3": {
+        "criterio": "HbA1c entre 7,5 % y 10 %",
+        "aciertos": 30,
+        "total": 30
+      },
+      "E1": {
+        "criterio": "Embarazo (exclusión)",
+        "aciertos": 30,
+        "total": 30
+      },
+      "E2": {
+        "criterio": "Insuficiencia renal grave (exclusión)",
+        "aciertos": 30,
+        "total": 30
+      },
+      "E3": {
+        "criterio": "Uso de insulina (exclusión)",
+        "aciertos": 30,
+        "total": 30
+      },
+      "E4": {
+        "criterio": "Otro estudio en los últimos 6 meses (exclusión)",
+        "aciertos": 30,
+        "total": 30
+      }
+    }
+  },
+  "dificiles_propios_12": {
+    "n": 12,
+    "asistente": {
+      "matriz": {
+        "posible candidato": {
+          "posible candidato": 3,
+          "no candidato": 0,
+          "revisar": 2
+        },
+        "no candidato": {
+          "posible candidato": 1,
+          "no candidato": 2,
+          "revisar": 0
+        },
+        "revisar": {
+          "posible candidato": 0,
+          "no candidato": 0,
+          "revisar": 4
+        }
+      },
+      "por_clase": {
+        "posible candidato": {
+          "precision": 0.75,
+          "recall": 0.6,
+          "f1": 0.6666666666666665
+        },
+        "no candidato": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8
+        },
+        "revisar": {
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        }
+      },
+      "macro_f1": 0.7555555555555555,
+      "exactitud": 0.75,
+      "candidatos_perdidos": 0,
+      "falsos_candidatos": 1
+    },
+    "base_ingenua": {
+      "matriz": {
+        "posible candidato": {
+          "posible candidato": 0,
+          "no candidato": 5,
+          "revisar": 0
+        },
+        "no candidato": {
+          "posible candidato": 0,
+          "no candidato": 3,
+          "revisar": 0
+        },
+        "revisar": {
+          "posible candidato": 0,
+          "no candidato": 4,
+          "revisar": 0
+        }
+      },
+      "por_clase": {
+        "posible candidato": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "no candidato": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4
+        },
+        "revisar": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "macro_f1": 0.13333333333333333,
+      "exactitud": 0.25,
+      "candidatos_perdidos": 5,
+      "falsos_candidatos": 0
+    },
+    "base_con_negacion": {
+      "matriz": {
+        "posible candidato": {
+          "posible candidato": 2,
+          "no candidato": 1,
+          "revisar": 2
+        },
+        "no candidato": {
+          "posible candidato": 2,
+          "no candidato": 1,
+          "revisar": 0
+        },
+        "revisar": {
+          "posible candidato": 1,
+          "no candidato": 3,
+          "revisar": 0
+        }
+      },
+      "por_clase": {
+        "posible candidato": {
+          "precision": 0.4,
+          "recall": 0.4,
+          "f1": 0.4000000000000001
+        },
+        "no candidato": {
+          "precision": 0.2,
+          "recall": 0.3333333333333333,
+          "f1": 0.25
+        },
+        "revisar": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "macro_f1": 0.2166666666666667,
+      "exactitud": 0.25,
+      "candidatos_perdidos": 1,
+      "falsos_candidatos": 3
+    },
+    "citas_literales": "78/78",
+    "errores_criterio": [
+      {
+        "id": "DIF-02",
+        "criterio": "E4",
+        "gold": "no cumple",
+        "sistema": "sin información",
+        "cita": null,
+        "decision_gold": "posible candidato",
+        "decision_sistema": "revisar"
+      },
+      {
+        "id": "DIF-03",
+        "criterio": "I3",
+        "gold": "cumple",
+        "sistema": "sin información",
+        "cita": null,
+        "decision_gold": "posible candidato",
+        "decision_sistema": "revisar"
+      },
+      {
+        "id": "DIF-04",
+        "criterio": "I3",
+        "gold": "no cumple",
+        "sistema": "cumple",
+        "cita": "HbA1c de ingreso 9,3 %",
+        "decision_gold": "no candidato",
+        "decision_sistema": "posible candidato"
+      }
+    ],
+    "ms_por_nota": 2.01903333345399,
+    "costo_por_nota_usd": 0.0,
+    "por_criterio": {
+      "I1": {
+        "criterio": "Edad 40 a 75 años",
+        "aciertos": 12,
+        "total": 12
+      },
+      "I2": {
+        "criterio": "Diabetes tipo 2 diagnosticada hace >= 1 año",
+        "aciertos": 12,
+        "total": 12
+      },
+      "I3": {
+        "criterio": "HbA1c entre 7,5 % y 10 %",
+        "aciertos": 10,
+        "total": 12
+      },
+      "E1": {
+        "criterio": "Embarazo (exclusión)",
+        "aciertos": 12,
+        "total": 12
+      },
+      "E2": {
+        "criterio": "Insuficiencia renal grave (exclusión)",
+        "aciertos": 12,
+        "total": 12
+      },
+      "E3": {
+        "criterio": "Uso de insulina (exclusión)",
+        "aciertos": 12,
+        "total": 12
+      },
+      "E4": {
+        "criterio": "Otro estudio en los últimos 6 meses (exclusión)",
+        "aciertos": 11,
+        "total": 12
+      }
+    }
+  },
+  "las_60_notas": {
+    "decisiones": {
+      "posible candidato": 20,
+      "no candidato": 28,
+      "revisar": 12
+    },
+    "avisos": 32,
+    "fugas_de_datos_personales": 0,
+    "citas_no_literales": 0
+  }
+}
