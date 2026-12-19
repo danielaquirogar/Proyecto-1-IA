@@ -90,7 +90,7 @@ nota original ──► redactar (R6) ──► PuertaExterna ──► extracto
 | E3 Uso de insulina (exclusión) | 42/42 |
 | E4 Otro estudio en los últimos 6 meses (exclusión) | 41/42 |
 
-### Tres errores explicados
+### Tres errores (de mis casos difíciles; en las notas del paquete no hubo errores) explicados:
 
 | # | Caso | Criterio | Esperado | Obtuvo | Decisión esperada → obtenida |
 |---|---|---|---|---|---|
