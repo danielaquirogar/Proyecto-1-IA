@@ -47,7 +47,7 @@ nota original ──► redactar (R6) ──► PuertaExterna ──► extracto
 | `elegibilidad/aviso.py` | R7: aviso, informe con evidencia, bitácora de respuesta del médico (sin función de contacto al paciente) |
 | `elegibilidad/linea_base.py`, `evaluar.py` | R8: reglas simples de palabras clave y métricas |
 
-### Decisiones de diseño que conviene conocer
+### Decisiones de diseño 
 
 - **El «modelo» es local y por reglas.** Cumple «sin servicios pagados». Para usar un LLM se reemplaza `extraer` por una función con la misma salida y se pasa a `PuertaExterna(modelo=...)`: solo recibirá texto redactado, y sus citas pasan por la misma verificación literal (una cita inventada invalida el criterio y manda al paciente a «revisar»).
 - **Cita por criterio.** Para «no cumple» por negación la cita incluye la negación («No usa insulina»), no solo la palabra clave.
@@ -150,7 +150,7 @@ Modelo local por reglas: **US$ 0,00 por nota**, sin red ni claves, unos 0,5 ms p
 
 ## Uso de herramientas de IA
 
-- **Claude (versión gratuita):** me ayudó a diseñar y escribir el código del asistente y de la evaluación, las pruebas y el borrador del README. Adapté la solución a los archivos del desafío y comprobé los resultados ejecutando el código en mi equipo.
+- **Claude (versión gratuita):** me ayudó a diseñar y escribir el código del asistente, de las pruebas y de la evaluación. Adapté la solución a los archivos del desafío y comprobé los resultados ejecutando el código en mi equipo.
 - **Modo IA de la Búsqueda de Google (gratuita):** Nombre oficial de esta IA: Gemini (desarrollada por Google). La usé para cruzar las tablas de etiquetas con la salida JSON. Los resultados que me importaban los verifiqué yo contra las notas originales.
 - Las decisiones finales y la revisión de los resultados son mías.
 
