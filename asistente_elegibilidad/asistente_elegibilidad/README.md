@@ -90,7 +90,7 @@ nota original ──► redactar (R6) ──► PuertaExterna ──► extracto
 | E3 Uso de insulina (exclusión) | 42/42 |
 | E4 Otro estudio en los últimos 6 meses (exclusión) | 41/42 |
 
-### Tres errores explicados
+### TRES ERRORES (de mis casos difíciles; en las notas del paquete no hubo errores) explicados
 
 | # | Caso | Criterio | Esperado | Obtuvo | Decisión esperada → obtenida |
 |---|---|---|---|---|---|
@@ -146,13 +146,12 @@ Después de ejecutar `python evaluar.py` y las 17 pruebas automáticas (`python 
 
 ## Costo
 
-Modelo local por reglas: **US$ 0,00 por nota**, sin red ni claves, unos 0,5 ms por nota. Si se reemplazara por un LLM de pago, `evaluar.py` es el lugar para medir el costo por nota y compararlo con estas cifras.
+US$ 0,00 por nota: modelo local por reglas, sin servicios de pago ni conexión a internet, y unos pocos milisegundos por nota. Las herramientas de IA usadas durante el desarrollo fueron versiones gratuitas.
 
 ## Uso de herramientas de IA
 
 - **Claude (versión gratuita):** me ayudó a diseñar y escribir el código del asistente, de las pruebas y de la evaluación. Adapté la solución a los archivos del desafío y comprobé los resultados ejecutando el código en mi equipo.
-- **Modo IA de la Búsqueda de Google (gratuita):** Nombre oficial de esta IA: Gemini (desarrollada por Google). La usé para cruzar las tablas de etiquetas con la salida JSON. Los resultados que me importaban los verifiqué yo contra las notas originales.
-- Las decisiones finales y la revisión de los resultados son mías.
+- **Modo IA de la Búsqueda de Google (Gemini, gratuita):** la usé para cruzar las tablas de etiquetas con la salida JSON; lo importante lo verifiqué yo contra las notas originales. Las decisiones finales son mías.
 
 ## Limitaciones (leer antes de confiar en las cifras)
 
